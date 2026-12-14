@@ -1,0 +1,9 @@
+{
+    "version": 1.0,
+    "model": "qwen38-flash-next",
+    "telemetry_name": "smartFormFillFormType",
+    "triggers": ["formFillInvoked"],
+    "run_terminal": true,
+    "purpose": "chat",
+    "service_type": "telemetry"
+}
