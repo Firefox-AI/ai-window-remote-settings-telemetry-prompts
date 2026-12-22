@@ -1,6 +1,6 @@
 {
     "version": 1.0,
-    "model": "qwen3-235b-a22b-instruct-2507-maas",
+    "model": "qwen38-flash-next",
     "telemetry_name": "wasSuccessful",
     "triggers": ["uniform_sample"],
     "run_terminal": true,
