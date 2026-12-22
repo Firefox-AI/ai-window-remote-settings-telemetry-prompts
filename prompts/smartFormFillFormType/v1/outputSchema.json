@@ -1,0 +1,14 @@
+{
+    "formType": [
+        "travel",
+        "registration",
+        "checkout",
+        "product_search",
+        "job_application",
+        "application",
+        "booking",
+        "contact",
+        "survey",
+        "other"
+    ]
+}
